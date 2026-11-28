@@ -1,1 +1,1 @@
-This is a prototype simulation by wugzi for an upcoming proect. The purpose of this simulation is to make a proof-of-concept for simple AI decision trees. 
+This is a prototype simulation by wugzi for an upcoming proect. The purpose of this simulation is to make a proof-of-concept for simple NPC decision trees. 
